@@ -12,7 +12,11 @@ let solution ~compare =
       Int.of_string item1 * Int.of_string item2
       * Int.of_string item3
       |> Int.to_string |> print_endline
-  | _ -> print_endline "weird state"
+  | inputs ->
+      raise_s
+        [%message
+          "weird state with < 3 inputs"
+            (inputs : (string * int) list)]
 
 let run part =
   match part with
