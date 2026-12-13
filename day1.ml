@@ -1,7 +1,7 @@
 open! Core
 
 let solution ~compare =
-  In_channel.read_lines "day1.txt"
+  In_channel.read_lines "inputs/day1.txt"
   |> List.fold ~init:String.Map.empty ~f:(fun counter num ->
       Map.update counter num ~f:(function
         | None -> 1

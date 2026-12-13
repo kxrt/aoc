@@ -1,2 +1,3 @@
 _build
-day*.txt
+inputs/
+*/inputs/
