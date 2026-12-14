@@ -1,6 +1,8 @@
 open! Core
 
-let days = Int.Map.of_alist_exn [ (1, Day1.run) ]
+let days =
+  Int.Map.of_alist_exn [ (1, Day1.run); (2, Day2.run) ]
+
 let find_day ~day ~part = Map.find_exn days day part
 
 let command =
